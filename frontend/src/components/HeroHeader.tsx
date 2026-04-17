@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Search, Bell, User, Activity } from 'lucide-react';
 import { motion } from 'framer-motion';
 

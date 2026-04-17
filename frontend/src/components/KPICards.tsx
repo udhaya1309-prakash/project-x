@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+
 import { motion } from 'framer-motion';
 import { TrendingUp, Target, Activity, ShieldCheck, Zap } from 'lucide-react';
 

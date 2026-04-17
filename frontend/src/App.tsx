@@ -1,4 +1,3 @@
-import React from 'react';
 import HeroHeader from './components/HeroHeader';
 import KPICards from './components/KPICards';
 import MainChart from './components/MainChart';
